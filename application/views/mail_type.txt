@@ -1,0 +1,4 @@
+APC : Approval Kelas
+FPT : Form Permintaan Training
+LAT : Laporan Aktivitas Training
+AR : Assessment Request
